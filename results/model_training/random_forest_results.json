@@ -1,0 +1,11 @@
+{
+    "model": "Random Forest",
+    "best_parameters": {
+        "max_depth": null,
+        "min_samples_leaf": 3,
+        "n_estimators": 200
+    },
+    "cv_macro_f1": 0.5199788110190917,
+    "test_accuracy": 0.551,
+    "test_macro_f1": 0.5519086461228568
+}
