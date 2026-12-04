@@ -1,0 +1,20 @@
+[33ma065e94[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mshreeya-data-ml[m[33m, [m[1;31morigin/shreeya-data-ml[m[33m)[m refs/remotes/origin/shreeya-data-ml@{Thu Dec 3 12:18:01 2026}: update by push
+[33ma065e94[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mshreeya-data-ml[m[33m, [m[1;31morigin/shreeya-data-ml[m[33m)[m refs/heads/shreeya-data-ml@{Thu Dec 3 12:17:34 2026}: commit: changes added
+[33ma065e94[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mshreeya-data-ml[m[33m, [m[1;31morigin/shreeya-data-ml[m[33m)[m HEAD@{Thu Dec 3 12:17:34 2026}: commit: changes added
+[33m1645034[m refs/remotes/origin/shreeya-data-ml@{Fri Nov 27 22:44:29 2026}: update by push
+[33m1645034[m refs/heads/shreeya-data-ml@{Fri Nov 27 22:44:05 2026}: commit: Complete classical model training and evaluation
+[33m1645034[m HEAD@{Fri Nov 27 22:44:05 2026}: commit: Complete classical model training and evaluation
+[33m072186f[m refs/remotes/origin/shreeya-data-ml@{Wed Nov 25 14:15:35 2026}: update by push
+[33m072186f[m refs/heads/shreeya-data-ml@{Wed Nov 25 14:15:21 2026}: commit: Feature Extraction
+[33m072186f[m HEAD@{Wed Nov 25 14:15:21 2026}: commit: Feature Extraction
+[33m54da800[m refs/remotes/origin/shreeya-data-ml@{Wed Nov 25 14:01:49 2026}: update by push
+[33m54da800[m refs/heads/shreeya-data-ml@{Wed Nov 25 14:01:37 2026}: commit: Data Preprocessing
+[33m54da800[m HEAD@{Wed Nov 25 14:01:37 2026}: commit: Data Preprocessing
+[33md96ebe4[m refs/remotes/origin/shreeya-data-ml@{Wed Nov 25 13:45:35 2026}: update by push
+[33md96ebe4[m refs/heads/shreeya-data-ml@{Wed Nov 25 13:45:07 2026}: commit: Data Validation
+[33md96ebe4[m HEAD@{Wed Nov 25 13:45:07 2026}: commit: Data Validation
+[33m9706195[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m refs/heads/shreeya-data-ml@{Mon Nov 23 19:07:34 2026}: branch: Created from HEAD
+[33m9706195[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m HEAD@{Mon Nov 23 19:07:34 2026}: checkout: moving from main to shreeya-data-ml
+[33m9706195[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m refs/heads/main@{Mon Nov 23 18:12:58 2026}: clone: from https://github.com/Shreeyaa00/wildfire-burn-severity.git
+[33m9706195[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m refs/remotes/origin/HEAD@{Mon Nov 23 18:12:58 2026}: clone: from https://github.com/Shreeyaa00/wildfire-burn-severity.git
+[33m9706195[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m HEAD@{Mon Nov 23 18:12:58 2026}: clone: from https://github.com/Shreeyaa00/wildfire-burn-severity.git
