@@ -1,0 +1,9 @@
+Metric,Value
+Accuracy,0.647
+Precision,0.6687765069963204
+Recall,0.647
+F1 Score,0.650935387155445
+Predictive Entropy,0.7447448968887329
+Expected Entropy,0.7335472702980042
+Mutual Information,0.011197649873793125
+Prediction Variance,0.0014950261684134603

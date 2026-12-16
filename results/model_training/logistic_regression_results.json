@@ -1,0 +1,9 @@
+{
+    "model": "Logistic Regression",
+    "best_parameters": {
+        "model__C": 1
+    },
+    "cv_macro_f1": 0.5753096658177951,
+    "test_accuracy": 0.5965,
+    "test_macro_f1": 0.5974342425396095
+}

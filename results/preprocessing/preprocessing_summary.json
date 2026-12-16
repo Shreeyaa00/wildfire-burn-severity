@@ -1,0 +1,26 @@
+{
+    "patch_size": 16,
+    "input_channels": 12,
+    "training_samples": 8000,
+    "testing_samples": 2000,
+    "training_shape": [
+        8000,
+        12,
+        16,
+        16
+    ],
+    "testing_shape": [
+        2000,
+        12,
+        16,
+        16
+    ],
+    "normalization": "Per-channel standardization using training data statistics",
+    "random_state": 42,
+    "classes": {
+        "0": "Unburned-to-Low",
+        "1": "Low",
+        "2": "Moderate",
+        "3": "High"
+    }
+}

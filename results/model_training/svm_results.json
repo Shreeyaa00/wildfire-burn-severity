@@ -1,0 +1,11 @@
+{
+    "model": "SVM",
+    "best_parameters": {
+        "model__C": 10,
+        "model__gamma": 0.01,
+        "model__kernel": "rbf"
+    },
+    "cv_macro_f1": 0.5827453313522362,
+    "test_accuracy": 0.5975,
+    "test_macro_f1": 0.5993202142632035
+}

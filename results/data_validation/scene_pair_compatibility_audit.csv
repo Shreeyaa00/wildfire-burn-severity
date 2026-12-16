@@ -1,0 +1,13 @@
+fire_id,assessment_type,pre_sensor,post_sensor,pre_date,post_date,event_date_from_id,same_sensor,pre_date_after_event_id
+mtbs_co3901210474920130611_20834,Extended,Landsat 5 TM,Landsat 8 OLI,2011-07-19,2014-06-25,2013-06-11,False,False
+mtbs_ca3859812261820171009_10008069,Extended,Landsat 8 OLI,Landsat 8 OLI,2017-07-07,2018-07-10,2017-10-09,True,False
+mtbs_or4229712395420170712_10007746,Extended,Landsat 8 OLI,Landsat 8 OLI,2017-07-14,2018-07-01,2017-07-12,True,True
+mtbs_ca3982012144020181108_10012493,Extended,Landsat 8 OLI,Landsat 8 OLI,2018-07-19,2019-07-22,2018-11-08,True,False
+mtbs_co3749610529120180627_10011453,Extended,Landsat 8 OLI,Landsat 8 OLI,2017-07-19,2019-07-09,2018-06-27,True,False
+mtbs_ca3432611848120191010_10015815,Initial,Sentinel-2B,Sentinel-2B,2019-10-06,2019-11-05,2019-10-10,True,False
+mtbs_co4020310623920201014_10020560,Extended,Landsat 8 OLI,Landsat 8 OLI,2020-09-04,2021-09-07,2020-10-14,True,False
+mtbs_ca3658211879520210912_10022054,Extended,Landsat 8 OLI,Landsat 8 OLI,2021-06-11,2022-06-14,2021-09-12,True,False
+mtbs_ca3858612053820210815_10024007,Extended,Landsat 8 OLI,Landsat 8 OLI,2021-08-05,2022-07-23,2021-08-15,True,False
+mtbs_ca3987612137920210714_10023957,Extended,Landsat 8 OLI,Landsat 8 OLI,2020-07-08,2022-07-14,2021-07-14,True,False
+mtbs_or4261612142120210706_10024129,Extended,Landsat 8 OLI,Landsat 8 OLI,2021-06-25,2022-07-14,2021-07-06,True,False
+mtbs_ca3900612074520220907_10028757,Extended,Landsat 8 OLI,Landsat 9 OLI-2,2022-07-07,2023-07-18,2022-09-07,False,False
